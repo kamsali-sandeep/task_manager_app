@@ -1,0 +1,76 @@
+/* Task Input Container */
+.task-input-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+/* Task Input Field */
+.task-input {
+  flex: 1;
+  padding: 12px 16px;
+  font-size: 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.task-input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.task-input::placeholder {
+  color: #999;
+}
+
+/* Add Button */
+.task-add-btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.task-add-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(102, 126, 234, 0.3);
+}
+
+.task-add-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.task-add-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .task-input-container {
+    gap: 8px;
+    margin-bottom: 25px;
+  }
+
+  .task-input {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+
+  .task-add-btn {
+    padding: 10px 18px;
+    font-size: 14px;
+  }
+}
